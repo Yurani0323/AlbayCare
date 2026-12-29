@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/background_dialog_redondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:id="@+id/imgIconoVeredicto"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_loading" />
+
+        <TextView
+            android:id="@+id/txtVeredictoIA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Analizando plato..."
+            android:textColor="#1E293B"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtDetallePlato"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Esperando análisis de Gemini..."
+        android:textColor="#64748B"
+        android:textSize="15sp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnCerrarDialog"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ENTENDIDO"
+        android:backgroundTint="#10B981"
+        app:cornerRadius="12dp"
+        android:textStyle="bold"/>
+
+
+
+</LinearLayout>

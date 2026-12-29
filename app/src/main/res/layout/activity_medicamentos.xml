@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D47A1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- CONTENEDOR BLANCO -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:elevation="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- TITULO -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medicamentos"
+                android:textColor="#0D47A1"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+            <!-- TARJETA -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFF3E0"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💊 Metformina"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF6F00"
+                    android:maxLines="2"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dosis: 800 mg"
+                    android:layout_marginTop="8dp"
+                    android:textColor="#444444"
+                    android:maxLines="1"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Frecuencia: 3 veces al día"
+                    android:textColor="#444444"
+                    android:maxLines="2"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Controla el azúcar en la sangre"
+                    android:textColor="#444444"
+                    android:layout_marginBottom="10dp"
+                    android:maxLines="2"/>
+
+            </LinearLayout>
+
+            <!-- HORARIOS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🕒 Horarios"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:layout_marginBottom="10dp"/>
+
+            <CheckBox
+                android:id="@+id/chkManana"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7:00 AM - Tomar Metformina"
+                android:textColor="#333333"
+                android:buttonTint="#FF6F00"/>
+
+            <CheckBox
+                android:id="@+id/chkMediodia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12:00 PM - Tomar Metformina"
+                android:textColor="#333333"
+                android:buttonTint="#FF6F00"/>
+
+            <CheckBox
+                android:id="@+id/chkNoche"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="7:00 PM - Tomar Metformina"
+                android:textColor="#333333"
+                android:buttonTint="#FF6F00"/>
+
+            <!-- RECOMENDACIONES -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍽 Recomendaciones"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• Tomar después de las comidas\n• No consumir alcohol\n• Beber suficiente agua\n• No saltar dosis"
+                android:textColor="#555555"
+                android:maxLines="6"/>
+
+            <!-- EFECTOS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠ Posibles efectos"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• Náuseas\n• Dolor estomacal\n• Mareo leve\n• Diarrea"
+                android:textColor="#555555"
+                android:maxLines="5"/>
+
+            <!-- BOTONES -->
+            <Button
+                android:id="@+id/btnRecordatorio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="🔔 Activar recordatorios"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF6F00"
+                android:layout_marginTop="30dp"
+                android:padding="14dp"/>
+
+            <Button
+                android:id="@+id/btnDesactivar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="🔔 Desactivar recordatorios"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF6F00"
+                android:layout_marginTop="16dp"
+                android:padding="14dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

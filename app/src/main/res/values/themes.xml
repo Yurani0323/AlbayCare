@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Albadiabetes" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- 🎨 COLORES -->
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#10B981</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#FFFFFF</item>
+
+    </style>
+
+    <style name="Theme.Albadiabetes" parent="Base.Theme.Albadiabetes"/>
+
+</resources>

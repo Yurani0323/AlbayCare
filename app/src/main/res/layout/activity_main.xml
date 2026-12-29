@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D47A1"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Albay Care"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="4dp"
+        android:maxLines="1"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tu salud, nuestro compromiso"
+        android:textSize="14sp"
+        android:textColor="#BBDEFB"
+        android:layout_marginBottom="12dp"
+        android:maxLines="2"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        app:cardCornerRadius="50dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="12dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/logonuevo"
+            android:scaleType="centerInside"
+            android:background="#FFFFFF"
+            android:padding="8dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnConsejos"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+                android:text="📖\nConsejos"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:maxLines="2"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:backgroundTint="#1976D2"
+                android:textColor="#FFFFFF"
+                android:layout_margin="6dp"
+                app:cornerRadius="16dp"/>
+
+            <Button
+                android:id="@+id/btnAlimentacion"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+                android:text="🥗\nAlimentación"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:maxLines="2"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:backgroundTint="#388E3C"
+                android:textColor="#FFFFFF"
+                android:layout_margin="6dp"
+                app:cornerRadius="16dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnMedicamentos"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+                android:text="💊\nMedicamentos"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:maxLines="2"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:backgroundTint="#F57C00"
+                android:textColor="#FFFFFF"
+                android:layout_margin="6dp"
+                app:cornerRadius="16dp"/>
+
+            <Button
+                android:id="@+id/btnEmergencia"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+                android:text="⚠️\nEmergencia"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:maxLines="2"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:backgroundTint="#D32F2F"
+                android:textColor="#FFFFFF"
+                android:layout_margin="6dp"
+                app:cornerRadius="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnGlucosa"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:text="🩸\nRegistrar Glucosa"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:backgroundTint="#0288D1"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"
+        android:layout_marginHorizontal="6dp"
+        app:cornerRadius="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2026 Albay Care"
+        android:textSize="12sp"
+        android:textColor="#BBDEFB"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
